@@ -3,14 +3,13 @@
 To bypass Halo's Invalid Product Key error and our installer's Activation menu, merge one of the following .reg files into your Windows Registry ***before installing SPV3***.
 **Note**: Registry Entry files are plain text. In other words, any text editor can view and edit them before you merge them into your Registry.
 
-Windows 64-bit:
-- https://cdn.discordapp.com/attachments/735711078717325323/1008167430541037670/HaloCustomEdition_ZeroKey_Win32-on-Win64.reg
+| OS type | Registry entries
+|-------- | ----------------
+| 64-bit  | https://cdn.discordapp.com/attachments/735711078717325323/1008167430541037670/HaloCustomEdition_ZeroKey_Win32-on-Win64.reg
+| 32-bit  | https://cdn.discordapp.com/attachments/682885060256727047/1012970951224328202/HaloCustomEdition_ZeroKey_Win32.reg
 
-Windows 32-bit:
-https://cdn.discordapp.com/attachments/682885060256727047/1012970951224328202/HaloCustomEdition_ZeroKey_Win32.reg
-
-```explanation```
-Halo does little to validate its Product ID.
+### Explanation
+Halo does little to verify its Product ID.
 
 `PID` can be all any numbers split by dashes (see codeblock)
 `DigitalProductID` requires two set bytes: `0x0` = `0xa4`, `0x4` = `0x03` The rest can be random.
