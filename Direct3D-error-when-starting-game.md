@@ -32,6 +32,9 @@ In *very* rare cases, it may have been disabled due to a hardware malfunction an
 1. [Enable Hardware Accelerated GPU Scheduling](https://www.elevenforum.com/t/turn-on-or-off-hardware-accelerated-gpu-scheduling-in-windows-11.852/)
 2. [Change Graphics Performance Preference](https://www.elevenforum.com/t/change-graphics-performance-preference-for-apps-in-windows-11.5675/)
 
+## Windows 8.1, 8, 7, and older
+There are no known tutorials for toggling GPU hardware acceleration on these older operating systems. Sorry :(
+
 <br/>
 
 ```
